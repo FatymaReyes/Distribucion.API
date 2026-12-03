@@ -1,0 +1,21 @@
+
+@Distribucion.API_HostAddress = http://localhost:5196
+
+### Consultar conductores
+GET {{Distribucion.API_HostAddress}}/api/conductores
+Accept: application/json
+
+###
+
+### Registrar conductor
+POST {{Distribucion.API_HostAddress}}/api/conductores
+Content-Type: application/json
+
+{
+  "nombre": "Ana",
+  "apellidos": "Lopez",
+  "telefono": "5551234567",
+  "correo": "ana@example.com"
+}
+
+###
